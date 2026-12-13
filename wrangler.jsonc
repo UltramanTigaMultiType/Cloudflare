@@ -1,1 +1,10 @@
-
+// Wrangler 配置：https://developers.cloudflare.com/workers/wrangler/configuration/
+{
+  // Worker 的名字。要更新 Cloudflare 上已有的 Worker，这里必须和它的名字完全一致；
+  // 否则会新建一个同名之外的 Worker。
+  "name": "gh-proxy",
+  // 入口文件
+  "main": "workers.js",
+  // 兼容性日期，保持不变即可
+  "compatibility_date": "2024-09-01"
+}
